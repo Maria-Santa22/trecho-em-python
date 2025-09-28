@@ -1,2 +1,27 @@
-<?php
-?>
+import sys
+from time import sleep
+
+def printLyrics():
+    print()
+    print()
+    lines = [
+        ("Vai encontrar", 0.22),
+        ("Alguém que você ame e te faça o que fez comigo", 0.06),
+        ("E vai chorar", 0.2),
+        ("Cada lágrima que um dia derramei por te querer, por te amar", 0.072),
+        ("E vai sentir", 0.23),
+        ("A dor da indiferença desse alguém que só te engana", 0.062),
+        ("Vai aprender", 0.2),
+        ("A viver e dar valor no amor de quem te ama", 0.06)
+    ]
+    
+    delays = [0.6, 1.5, 1.7, 1.4, 0.6, 1.5, 1.5, 2.0]  
+
+    for i, (line, char_delay) in enumerate(lines):
+        for char in line:
+            print(char, end='', flush=True)
+            sleep(char_delay)
+        print()
+        sleep(delays[i])
+
+printLyrics()
